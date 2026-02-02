@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Age Division</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .header{
+            padding: 30px;
+            background-color: grey;
+            margin-left: 50px;
+            margin-right: 50px;
+            margin-top: 10px;
+            border-radius: 3px;
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+        }
+        .container{
+            border: 2px solid orange;
+            padding: 20px;
+            width: 50%;
+            margin: auto;
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+        }
+        input{
+            padding: 8px;
+            margin: 10px;
+            border-radius: 3px;
+            border-color: black;
+        }
+        button{
+            padding: 10px;
+            border-radius: 10px;
+            border-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="header"><h1>Which Basketball age division are you?</h1></div><br>
+    <div class="container">
+        <p>Enter your age:</p>
+            <input type="number" id="age1">
+        <button py-click="calculate">Check Division</button>
+        <h3 id="division"></h3>
+    </div>
+
+ <py-script src="main.py"></py-script>
+</body>
+</html>
